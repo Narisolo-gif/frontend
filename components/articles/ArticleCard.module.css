@@ -1,0 +1,23 @@
+.card {
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: box-shadow 0.2s ease-in-out;
+  width: 100%;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.title {
+  font-size: 1.25rem; /* ~20px */
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.content {
+  color: #4b5563; /* gris */
+  font-size: 0.95rem;
+}
