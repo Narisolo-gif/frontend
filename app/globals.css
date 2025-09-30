@@ -33,3 +33,35 @@ body {
   padding-top: 20px;
   padding-bottom: 20px;
 }
+
+.titre{
+  margin-bottom: 20px;
+  color : #5463a9;
+  text-transform: uppercase;
+}
+
+
+.search-btn {
+  background-color: #5463a9 !important; /* bleu */
+  color: #fff !important; /* texte / icône en blanc */
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+  color: #414042 !important; /* texte / icône en gris foncé */
+}
+
+.sort-btn, .btn-send{
+  background-color: #5463a9 !important; /* rouge */
+  color: #fff !important; /* texte / icône en blanc */
+  border: none;
+  transition: background-color 0.3s ease;
+}
+.sort-btn:hover, .btn-send:hover {
+  color: #414042 !important; /* texte / icône en gris foncé */
+}
+
+.gris-clair{
+  background-color: #f6f6f6 !important; /* gris très clair */
+}
