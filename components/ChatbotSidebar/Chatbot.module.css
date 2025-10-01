@@ -1,0 +1,22 @@
+.user {
+  background-color: #5463a9;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 12px;
+  margin-bottom: 4px;
+}
+
+.bot {
+  background-color: #f6f6f6;
+  color: #414042;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 12px;
+  margin-bottom: 4px;
+}
+
+.badge {
+  display: inline-block !important;
+  max-width: 450px !important;
+  word-wrap: break-word !important;
+}

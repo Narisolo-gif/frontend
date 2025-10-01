@@ -40,16 +40,27 @@ body {
   text-transform: uppercase;
 }
 
+input.form-control {
+  border-right: none !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+.input-group-text{
+  background-color: transparent !important; 
+  color: #414042  !important; 
+  border: none;
+}
 
 .search-btn {
-  background-color: #5463a9 !important; /* bleu */
-  color: #fff !important; /* texte / icône en blanc */
+  background-color: #5463a9 !important; 
+  color: #fff !important; 
   border: none;
   transition: background-color 0.3s ease;
 }
 
 .search-btn:hover {
-  color: #414042 !important; /* texte / icône en gris foncé */
+  color: #414042 !important; 
 }
 
 .sort-btn, .btn-send{
